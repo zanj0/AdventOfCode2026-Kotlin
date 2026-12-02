@@ -2,6 +2,8 @@
 
 [Day 1](src/Day01.kt) reads one value per line from standard input and prints labeled answers for both parts. Timing goes to standard error.
 
+[Day 2](src/Day02.kt) reads color sequences from standard input. Run it with `kotlinc src/Day02.kt -include-runtime -d /tmp/aoc-day02.jar` followed by `java -jar /tmp/aoc-day02.jar < src/Day02.txt`.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
