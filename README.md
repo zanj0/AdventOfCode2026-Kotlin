@@ -4,6 +4,8 @@
 
 [Day 2](src/Day02.kt) reads color sequences from standard input. Run it with `kotlinc src/Day02.kt -include-runtime -d /tmp/aoc-day02.jar` followed by `java -jar /tmp/aoc-day02.jar < src/Day02.txt`.
 
+[Day 3](src/Day03.kt) counts axis-aligned squares and squares of any orientation in a grid read from standard input.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
