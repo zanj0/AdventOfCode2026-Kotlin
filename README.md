@@ -6,6 +6,8 @@
 
 [Day 3](src/Day03.kt) counts axis-aligned squares and squares of any orientation in a grid read from standard input.
 
+[Day 4](src/Day04.kt) finds the shortest repeating periods compatible with wildcard characters. It reads from standard input.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
