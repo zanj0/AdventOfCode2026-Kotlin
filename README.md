@@ -8,6 +8,8 @@
 
 [Day 4](src/Day04.kt) finds the shortest repeating periods compatible with wildcard characters. It reads from standard input.
 
+[Day 5](src/Day05.kt) reads microwave buttons from standard input and prints both sums of reachable display values.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
