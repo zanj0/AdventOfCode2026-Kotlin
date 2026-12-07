@@ -10,6 +10,8 @@
 
 [Day 5](src/Day05.kt) reads microwave buttons from standard input and prints both sums of reachable display values.
 
+[Day 6](src/Day06.kt) reads grid connections from standard input and prints the center node and the coordinates of node 2026.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
