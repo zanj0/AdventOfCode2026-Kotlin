@@ -14,6 +14,8 @@
 
 [Day 7](src/Day07.kt) reads location rules from standard input and prints the coordinates of SHOVEL and X.
 
+[Day 8](src/Day08.kt) traces characters through mirrored blocks to print the requested substring for each part.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
