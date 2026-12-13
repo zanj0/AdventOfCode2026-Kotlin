@@ -12,6 +12,8 @@
 
 [Day 6](src/Day06.kt) reads grid connections from standard input and prints the center node and the coordinates of node 2026.
 
+[Day 7](src/Day07.kt) reads location rules from standard input and prints the coordinates of SHOVEL and X.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
