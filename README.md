@@ -16,6 +16,8 @@
 
 [Day 8](src/Day08.kt) traces characters through mirrored blocks to print the requested substring for each part.
 
+[Day 9](src/Day09.kt) reads a grid of traces from standard input and calculates printing costs for both parts.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
