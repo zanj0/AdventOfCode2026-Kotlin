@@ -18,6 +18,8 @@
 
 [Day 9](src/Day09.kt) reads a grid of traces from standard input and calculates printing costs for both parts.
 
+[Day 10](src/Day10.kt) reads region maps from standard input and finds the minimum moves to shelter all robots using individual or broadcast instructions.
+
 ## Build and run
 
 From the repository root, compile with the included Gradle wrapper:
